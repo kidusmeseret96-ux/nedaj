@@ -1,0 +1,6 @@
+{
+  "name": "Nedaj - Adama Fuel & Gas Tracker",
+  "description": "Real-time crowdsourced gas station availability and crowd levels for Adama City, Ethiopia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
